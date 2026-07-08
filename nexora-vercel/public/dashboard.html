@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dashboard — NEXORA</title>
+<link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo sidebar-logo">NEXORA</div>
+      <nav class="nav">
+        <a href="#" class="nav-item active" data-section="overview">Overview</a>
+        <a href="#" class="nav-item" data-section="projects">Projects</a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="user-chip">
+          <div class="avatar" id="userAvatar">?</div>
+          <div>
+            <div class="user-name" id="userName">-</div>
+            <div class="user-email" id="userEmail">-</div>
+          </div>
+        </div>
+        <button id="logoutBtn" class="btn-secondary btn-block">Keluar</button>
+      </div>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main">
+      <header class="topbar">
+        <h1>Dashboard</h1>
+        <p class="muted">Ringkasan aktivitas dan proyek tim Anda.</p>
+      </header>
+
+      <!-- Stats -->
+      <section class="stats-grid" id="statsGrid"></section>
+
+      <!-- Projects -->
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Proyek Berjalan</h2>
+        </div>
+        <div id="projectsList" class="projects-grid"></div>
+      </section>
+
+      <!-- Activity -->
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Aktivitas Tim Terbaru</h2>
+        </div>
+        <ul id="activityList" class="activity-list"></ul>
+      </section>
+    </main>
+  </div>
+
+  <!-- Upload Modal -->
+  <div class="modal-overlay" id="uploadModal">
+    <div class="modal-card">
+      <h3>Upload File Project</h3>
+      <p class="muted" id="uploadModalProjectName"></p>
+      <input type="file" id="fileInput" multiple />
+      <div class="modal-actions">
+        <button class="btn-secondary" id="cancelUploadBtn">Batal</button>
+        <button class="btn-primary" id="confirmUploadBtn">Upload</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

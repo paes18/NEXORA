@@ -1,0 +1,47 @@
+{
+  "projects": [
+    {
+      "id": "proj-001",
+      "name": "Website Rebranding Nexora",
+      "description": "Redesign tampilan dan struktur website perusahaan.",
+      "owner": "Faiz",
+      "status": "In Progress",
+      "progress": 65,
+      "merged": false,
+      "lastUpdated": "2026-07-05",
+      "files": [],
+      "mergedZipUrl": null
+    },
+    {
+      "id": "proj-002",
+      "name": "Laporan Keuangan Q2",
+      "description": "Kompilasi laporan keuangan kuartal 2 dari seluruh divisi.",
+      "owner": "Rizaldi",
+      "status": "In Progress",
+      "progress": 40,
+      "merged": false,
+      "lastUpdated": "2026-07-04",
+      "files": [],
+      "mergedZipUrl": null
+    },
+    {
+      "id": "proj-003",
+      "name": "Riset Kompetitor",
+      "description": "Kumpulan data dan analisis kompetitor untuk strategi 2026.",
+      "owner": "Hilmy",
+      "status": "Completed",
+      "progress": 100,
+      "merged": true,
+      "lastUpdated": "2026-06-28",
+      "files": [],
+      "mergedZipUrl": null
+    }
+  ],
+  "activities": [
+    { "user": "Faiz", "action": "mengunggah 3 file baru ke", "target": "Website Rebranding Nexora", "time": "2 jam lalu" },
+    { "user": "Rizaldi", "action": "memperbarui progres", "target": "Laporan Keuangan Q2", "time": "5 jam lalu" },
+    { "user": "Hilmy", "action": "menyelesaikan penggabungan (merge) pada", "target": "Riset Kompetitor", "time": "Kemarin" },
+    { "user": "Yuda", "action": "menambahkan komentar pada", "target": "Website Rebranding Nexora", "time": "Kemarin" },
+    { "user": "Gibran", "action": "membuat proyek baru", "target": "Laporan Keuangan Q2", "time": "2 hari lalu" }
+  ]
+}

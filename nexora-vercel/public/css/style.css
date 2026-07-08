@@ -1,0 +1,446 @@
+/* ==========================================================
+   NEXORA — Stylesheet
+   Tema: Dark Blue (profesional & elegan) + netral abu/putih
+   ========================================================== */
+
+:root {
+  --nexora-navy: #0b1f3a;
+  --nexora-navy-light: #12294f;
+  --nexora-blue-accent: #2d5bff;
+  --nexora-bg: #f6f7f9;
+  --nexora-surface: #ffffff;
+  --nexora-border: #e5e8ee;
+  --nexora-text: #1f2937;
+  --nexora-text-muted: #6b7280;
+  --nexora-success: #16a34a;
+  --nexora-warning: #d97706;
+  --radius: 12px;
+  --shadow: 0 1px 3px rgba(11, 31, 58, 0.08), 0 1px 2px rgba(11, 31, 58, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+  background: var(--nexora-bg);
+  color: var(--nexora-text);
+}
+
+.muted {
+  color: var(--nexora-text-muted);
+}
+.small {
+  font-size: 12.5px;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: 1px;
+  color: var(--nexora-navy);
+}
+
+/* ============ Gate / Access Denied ============ */
+.gate-body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--nexora-navy);
+}
+.gate-card {
+  background: var(--nexora-surface);
+  border-radius: var(--radius);
+  padding: 40px;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+.gate-card .logo {
+  margin-bottom: 12px;
+}
+.gate-card h1 {
+  font-size: 20px;
+  color: var(--nexora-text);
+  margin: 0 0 12px;
+}
+
+/* ============ Login ============ */
+.login-body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(160deg, var(--nexora-navy) 0%, var(--nexora-navy-light) 60%, #1b3a66 100%);
+}
+.login-card {
+  width: 380px;
+  background: var(--nexora-surface);
+  border-radius: var(--radius);
+  padding: 40px 36px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+.tagline {
+  color: var(--nexora-text-muted);
+  font-size: 13px;
+  margin: 4px 0 28px;
+}
+.login-form {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.login-form label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--nexora-text);
+  margin-top: 10px;
+}
+.login-form input {
+  padding: 11px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--nexora-border);
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+.login-form input:focus {
+  border-color: var(--nexora-blue-accent);
+}
+.login-form button {
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: var(--nexora-navy);
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+.login-form button:hover {
+  background: var(--nexora-navy-light);
+}
+.error-msg {
+  color: #dc2626;
+  font-size: 13px;
+  min-height: 18px;
+  margin: 8px 0 0;
+}
+
+/* ============ App shell ============ */
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+.sidebar {
+  width: 240px;
+  background: var(--nexora-navy);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 18px;
+  flex-shrink: 0;
+}
+.sidebar-logo {
+  color: #ffffff;
+  margin-bottom: 32px;
+  padding-left: 6px;
+}
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex-grow: 1;
+}
+.nav-item {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.nav-item:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+.nav-item.active {
+  background: var(--nexora-blue-accent);
+  color: #fff;
+}
+.sidebar-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding-top: 16px;
+}
+.user-chip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--nexora-blue-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+}
+.user-name {
+  font-size: 13px;
+  font-weight: 600;
+}
+.user-email {
+  font-size: 11.5px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.main {
+  flex-grow: 1;
+  padding: 32px 40px;
+  max-width: 1200px;
+}
+.topbar h1 {
+  margin: 0 0 4px;
+  font-size: 26px;
+  color: var(--nexora-navy);
+}
+
+/* ============ Stats ============ */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 24px 0 32px;
+}
+.stat-card {
+  background: var(--nexora-surface);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--nexora-border);
+}
+.stat-card .stat-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--nexora-navy);
+}
+.stat-card .stat-label {
+  font-size: 13px;
+  color: var(--nexora-text-muted);
+  margin-top: 4px;
+}
+
+/* ============ Panel ============ */
+.panel {
+  background: var(--nexora-surface);
+  border-radius: var(--radius);
+  padding: 24px;
+  margin-bottom: 28px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--nexora-border);
+}
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+.panel-header h2 {
+  margin: 0;
+  font-size: 17px;
+  color: var(--nexora-navy);
+}
+
+/* ============ Projects ============ */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+.project-card {
+  border: 1px solid var(--nexora-border);
+  border-radius: 10px;
+  padding: 18px;
+  background: #fbfbfd;
+}
+.project-card h3 {
+  margin: 0 0 6px;
+  font-size: 15.5px;
+  color: var(--nexora-text);
+}
+.project-card p.desc {
+  font-size: 13px;
+  color: var(--nexora-text-muted);
+  margin: 0 0 12px;
+  min-height: 34px;
+}
+.badge {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+.badge-progress {
+  background: #e8edff;
+  color: var(--nexora-blue-accent);
+}
+.badge-completed {
+  background: #e6f6ec;
+  color: var(--nexora-success);
+}
+.progress-track {
+  height: 6px;
+  border-radius: 4px;
+  background: var(--nexora-border);
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--nexora-blue-accent);
+}
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* ============ Buttons ============ */
+.btn-primary,
+.btn-secondary,
+.btn-ghost {
+  font-size: 12.5px;
+  font-weight: 600;
+  border-radius: 7px;
+  padding: 7px 12px;
+  cursor: pointer;
+  border: none;
+  transition: opacity 0.15s ease;
+}
+.btn-primary {
+  background: var(--nexora-navy);
+  color: #fff;
+}
+.btn-secondary {
+  background: #eef0f4;
+  color: var(--nexora-text);
+}
+.btn-ghost {
+  background: transparent;
+  border: 1px solid var(--nexora-border);
+  color: var(--nexora-text);
+}
+.btn-primary:hover,
+.btn-secondary:hover,
+.btn-ghost:hover {
+  opacity: 0.85;
+}
+.btn-block {
+  width: 100%;
+}
+
+/* ============ Activity list ============ */
+.activity-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.activity-list li {
+  font-size: 13.5px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--nexora-border);
+}
+.activity-list li:last-child {
+  border-bottom: none;
+}
+.activity-list b {
+  color: var(--nexora-navy);
+}
+.activity-time {
+  color: var(--nexora-text-muted);
+  font-size: 12px;
+  float: right;
+}
+
+/* ============ Modal ============ */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(11, 31, 58, 0.5);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+.modal-overlay.open {
+  display: flex;
+}
+.modal-card {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 24px;
+  width: 380px;
+}
+.modal-card h3 {
+  margin: 0 0 6px;
+  color: var(--nexora-navy);
+}
+.modal-card input[type="file"] {
+  width: 100%;
+  margin: 16px 0;
+}
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* ============ Toast ============ */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: var(--nexora-navy);
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  box-shadow: var(--shadow);
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.25s ease;
+  pointer-events: none;
+}
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+  }
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
